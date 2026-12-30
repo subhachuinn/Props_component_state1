@@ -1,5 +1,5 @@
 
-
+// Learning Git - tracking file changes
 import './App.css'
 import UserCard from './assets/userCard'
 
