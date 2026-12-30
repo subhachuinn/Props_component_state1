@@ -1,0 +1,14 @@
+.user-container{
+    background-color: aqua;
+    padding: 20px;
+    color:blueviolet;
+    display:flex;
+    justify-content: center;
+    margin: 2px;
+}
+
+#user-img{
+    height: 50px;
+    border-radius: 10px;
+
+}
